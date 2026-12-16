@@ -126,6 +126,17 @@
     .recruitment-copy p { font-size: 16px; font-weight: 400; font-style: normal; color: #000000; line-height: 1.7; margin: 0 0 13px; }
     .recruitment-copy p:last-child { margin-bottom: 0; }
     .recruitment-copy a { font-weight: 400; }
+    .recruitment-copy a[href^="mailto:"] { overflow-wrap: anywhere; }
+    .email-subject {
+      display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 18px;
+      margin: 0 0 13px; padding: 10px 0; border-block: 1px solid #c5dbd4;
+      font-size: 16px; line-height: 1.55;
+    }
+    .email-subject dt { color: #315e52; font-weight: 600; }
+    @media (max-width: 600px) {
+      .email-subject { grid-template-columns: 1fr; gap: 0; }
+      .email-subject dd + dt { margin-top: 8px; }
+    }
 
     /* People cards */
     .people-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
@@ -308,7 +319,19 @@
         I would like to hear about a project you know well, the contribution you made, and a question you would be excited to explore next. A paper, implementation, careful replication, or technical analysis can give us a concrete starting point for that conversation. I value the ability to investigate a problem, explain your decisions, and follow through on an idea.
       </p>
       <p>
-        If this sounds like a good fit, please complete the <a href="https://docs.google.com/forms/d/e/1FAIpQLScTRq1vCwLpEXb23wykQvNdY0ZVdsPy01GkPCa9LLQMwdylEA/viewform?usp=dialog">Research Opportunity Interest Form</a> with your CV, relevant work, and availability. I appreciate the time you put into sharing your work. I may not be able to respond to individual emails from prospective students, so the form is the best way to express your interest.
+        If this sounds like a good fit, please complete the <a href="https://docs.google.com/forms/d/e/1FAIpQLScTRq1vCwLpEXb23wykQvNdY0ZVdsPy01GkPCa9LLQMwdylEA/viewform?usp=dialog">Research Opportunity Interest Form</a> with your CV, relevant work, and availability.
+      </p>
+      <p>
+        <strong>After you submit, please email me</strong> at <a href="mailto:zhenwang.work@gmail.com?subject=%5BResearch%20Interest%5D%20Full%20Name%20-%20Research%20Topic">zhenwang.work@gmail.com</a> from the address you enter in Question 01. A one-line confirmation is enough. No need to resend your materials.
+      </p>
+      <dl class="email-subject">
+        <dt>Subject line</dt>
+        <dd><strong>[Research Interest] Full Name - Research Topic</strong></dd>
+        <dt>Example</dt>
+        <dd>[Research Interest] Alex Chen - Agent Memory</dd>
+      </dl>
+      <p>
+        Thank you for taking the time to share your work. I may not be able to respond to every email individually.
       </p>
       <p>
         If you are also considering a PhD with me, I invite you to read <a href="https://docs.google.com/document/d/1yqprouXO7_D7P0ToJxLeZ_ZnnGFbuJ2biig3tWpnC1E/edit">Why Pursue a PhD in the Age of AI?</a> It explains my perspective on research training and working with students. You are welcome to share your PhD interests and longer-term plans in the form.
