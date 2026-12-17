@@ -145,6 +145,7 @@
 
     /* Services */
     .services-category { margin-bottom: 28px; }
+    .services-category[id] { scroll-margin-top: 80px; }
     .services-category:last-child { margin-bottom: 0; }
 
     .services-category-title {
@@ -234,6 +235,7 @@
     }
 
     @media (max-width: 768px) {
+      .services-category[id] { scroll-margin-top: 150px; }
       body { font-size: 15px; }
       .honors-list li { flex-direction: column; gap: 4px; }
       .honor-year { text-align: left; }
@@ -478,7 +480,7 @@
           </ul>
         </div>
 
-        <div class="services-category">
+        <div class="services-category" id="area-chairs">
           <h3 class="services-category-title">Area Chair / Senior PC Member</h3>
           <ul class="services-list tight">
             <li><strong>ICML</strong> <span class="service-years">Area Chair, 2027</span></li>

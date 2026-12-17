@@ -142,6 +142,7 @@
     .news-content strong,
     .news-content b,
     .news-content .news-highlight { font-weight: inherit; }
+    .news-content .paper-list { font-weight: 600; }
     .news-content a:focus-visible {
       text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
     }
@@ -182,6 +183,11 @@
       .sidebar-inner { position: static; max-height: none; padding: 30px 22px 22px; }
       .profile-photo img { width: 130px; height: 130px; }
       .content { padding: 26px 22px 36px; }
+    }
+
+    @media (max-width: 720px) {
+      #news { scroll-margin-top: 120px; }
+      .news-item { padding-inline: 12px; grid-template-columns: 60px 1fr; gap: 10px; }
     }
 
     @media print {
@@ -318,20 +324,24 @@
         <div class="news-wrap">
           <div class="news-container" id="newsBox">
             <div class="news-item">
+              <span class="news-date">Dec 2026</span>
+              <div class="news-content">Three papers accepted to <strong class="paper-list">ICLR 2027 (<a href="https://openreview.net/forum?id=S7ZxLLUpbb">Mind2Dialogue</a>, <a href="https://openreview.net/forum?id=OZNDo04U7I">LEAP-Bench</a>, <a href="https://openreview.net/forum?id=5m4uz1NzTg">Interpretability Lottery</a>)</strong>.</div>
+            </div>
+            <div class="news-item">
+              <span class="news-date">Dec 2026</span>
+              <div class="news-content"><a href="/page_honors_and_services.html#area-chairs">Recent service</a> · Area Chair (ICML 2027, ICLR 2027, ACL&nbsp;ARR) and Senior PC (AAAI 2027).</div>
+            </div>
+            <div class="news-item">
               <span class="news-date">Oct 2026</span>
               <div class="news-content">Happy to see our <a href="https://firebench.github.io/"><strong>FIRE-Bench</strong></a> (ICML'26) featured in the <a href="https://www.stateof.ai/State-of-AI-Report-2026.pdf"><strong>State of AI Report 2026</strong></a>!</div>
             </div>
             <div class="news-item">
               <span class="news-date">Sep 2026</span>
-              <div class="news-content">Two papers accepted to <strong>NeurIPS 2026</strong> (<a href="https://arxiv.org/abs/2605.08520">FlashEvolve</a> and <a href="https://arxiv.org/abs/2605.18641">Latent Visual Reasoning</a>).</div>
-            </div>
-            <div class="news-item">
-              <span class="news-date">Sep 2026</span>
-              <div class="news-content">Recent service: Area Chair for <strong>ICLR 2027</strong>, Senior PC for <strong>AAAI 2027</strong>, and Area Chair for <strong>ACL&nbsp;ARR</strong>.</div>
+              <div class="news-content">Two papers accepted to <strong class="paper-list">NeurIPS 2026 (<a href="https://arxiv.org/abs/2605.08520">FlashEvolve</a>, <a href="https://arxiv.org/abs/2605.18641">Latent Visual Reasoning</a>)</strong>.</div>
             </div>
             <div class="news-item">
               <span class="news-date">Aug 2026</span>
-              <div class="news-content"><a href="https://arxiv.org/abs/2606.16494">Lost at the End</a> accepted to <strong>EMNLP 2026</strong>, and <a href="https://arxiv.org/abs/2511.07338">DeepPersona</a> to <strong>Findings of EMNLP 2026</strong>.</div>
+              <div class="news-content">Two papers accepted to <strong class="paper-list">EMNLP 2026 (<a href="https://arxiv.org/abs/2606.16494">Lost at the End</a>, <a href="https://arxiv.org/abs/2511.07338">DeepPersona</a>)</strong>.</div>
             </div>
             <div class="news-item">
               <span class="news-date">Aug 2026</span>
@@ -351,15 +361,15 @@
             </div>
             <div class="news-item">
               <span class="news-date">Apr 2026</span>
-              <div class="news-content"><a href="https://firebench.github.io/" class="news-highlight">FIRE-Bench</a> accepted to ICML 2026: the first benchmark for reliably evaluating research agents on full-cycle scientific (re-)discovery with verifiable scoring.</div>
+              <div class="news-content"><a href="https://firebench.github.io/">FIRE-Bench</a> accepted to ICML 2026 (scientific rediscovery).</div>
             </div>
             <div class="news-item">
               <span class="news-date">Apr 2026</span>
-              <div class="news-content"><a href="https://www.biorxiv.org/content/10.1101/2025.09.08.674723" class="news-highlight">MutationProjector</a> accepted to <a href="https://aacrjournals.org/cancerdiscovery">Cancer Discovery</a> (IF: 33.3): the first genomics foundation model of cancer mutations, enabling precise predictions of therapeutic response.</div>
+              <div class="news-content"><a href="https://www.biorxiv.org/content/10.1101/2025.09.08.674723">MutationProjector</a> accepted by <a href="https://aacrjournals.org/cancerdiscovery">Cancer Discovery</a> (predicting treatment response).</div>
             </div>
             <div class="news-item">
               <span class="news-date">Apr 2026</span>
-              <div class="news-content"><a href="https://arxiv.org/pdf/2505.12808">De-Arena</a> was accepted to ACL 2026: an arena framework for evaluating LLMs using collective intelligence.</div>
+              <div class="news-content"><a href="https://arxiv.org/pdf/2505.12808">De-Arena</a> accepted to ACL 2026 (decentralized LLM evaluation).</div>
             </div>
             <div class="news-item">
               <span class="news-date">Mar 2026</span>
@@ -367,7 +377,7 @@
             </div>
             <div class="news-item">
               <span class="news-date">Jan 2026</span>
-              <div class="news-content"><a href="https://openreview.net/forum?id=pEJAja73dk" class="news-highlight">Nabla Reasoner</a> was accepted to ICLR 2026: LLM reasoning via test-time gradient descent in latent space.</div>
+              <div class="news-content"><a href="https://openreview.net/forum?id=pEJAja73dk">Nabla Reasoner</a> accepted to ICLR 2026 (latent reasoning via gradient descent).</div>
             </div>
             <div class="news-item">
               <span class="news-date">Dec 2025</span>
@@ -383,11 +393,11 @@
             </div>
             <div class="news-item">
               <span class="news-date">Sep 2025</span>
-              <div class="news-content">Part of a <a href="https://www.nature.com/articles/s41586-025-09989-7">newly accepted Nature paper</a> on multi-omics discovery; contributed TaijiChat, a Paper Copilot.</div>
+              <div class="news-content"><a href="https://www.nature.com/articles/s41586-025-09989-7">T Cell Programming</a> accepted by Nature (contributed TaijiChat).</div>
             </div>
             <div class="news-item">
               <span class="news-date">Sep 2025</span>
-              <div class="news-content"><span class="news-highlight">scPilot</span> accepted to NeurIPS 2025: omics-native reasoning for grounding LLMs in raw omics data.</div>
+              <div class="news-content"><a href="https://arxiv.org/abs/2602.11609">scPilot</a> accepted to NeurIPS 2025 (single-cell analysis).</div>
             </div>
             <div class="news-item">
               <span class="news-date">Aug 2025</span>
@@ -403,7 +413,7 @@
             </div>
             <div class="news-item">
               <span class="news-date">Jan 2025</span>
-              <div class="news-content"><a href="https://arxiv.org/abs/2406.12034">Self-MoE</a> accepted to ICLR 2025: transforming monolithic LLMs into modular self-specialized experts.</div>
+              <div class="news-content"><a href="https://arxiv.org/abs/2406.12034">Self-MoE</a> accepted to ICLR 2025 (self-specialized experts).</div>
             </div>
             <details class="news-older">
               <summary>Older news (2024 and earlier)</summary>
@@ -417,7 +427,7 @@
               </div>
               <div class="news-item">
                 <span class="news-date">Sep 2024</span>
-                <div class="news-content"><a href="https://arxiv.org/abs/2411.08733">DRPO</a> accepted to EMNLP 2024: first tuning-free method for self-aligning LLMs with human preferences.</div>
+                <div class="news-content"><a href="https://arxiv.org/abs/2411.08733">DRPO</a> accepted to EMNLP 2024 (tuning-free self-alignment).</div>
               </div>
               <div class="news-item">
                 <span class="news-date">Jul 2024</span>
@@ -425,7 +435,7 @@
               </div>
               <div class="news-item">
                 <span class="news-date">Jul 2024</span>
-                <div class="news-content"><a href="https://arxiv.org/abs/2404.05221">LLM Reasoners</a> accepted to COLM 2024. Check the 2.3k+ star <a href="https://github.com/maitrix-org/llm-reasoners">GitHub package</a>!</div>
+                <div class="news-content"><a href="https://arxiv.org/abs/2404.05221">LLM Reasoners</a> accepted to COLM 2024 (<a href="https://github.com/maitrix-org/llm-reasoners">open-source library</a>).</div>
               </div>
               <div class="news-item">
                 <span class="news-date">Feb 2024</span>
@@ -433,7 +443,7 @@
               </div>
               <div class="news-item">
                 <span class="news-date">Jan 2024</span>
-                <div class="news-content"><a href="https://arxiv.org/abs/2310.16427">PromptAgent</a> accepted to ICLR 2024: first principled framework for API-based prompt optimization.</div>
+                <div class="news-content"><a href="https://arxiv.org/abs/2310.16427">PromptAgent</a> accepted to ICLR 2024 (prompt optimization via planning).</div>
               </div>
               <div class="news-item">
                 <span class="news-date">Nov 2023</span>
@@ -449,11 +459,11 @@
               </div>
               <div class="news-item">
                 <span class="news-date">Oct 2023</span>
-                <div class="news-content"><a href="https://arxiv.org/abs/2305.14992">RAP</a> accepted to EMNLP 2023 Main: augmenting LLM reasoning with world models and planning.</div>
+                <div class="news-content"><a href="https://arxiv.org/abs/2305.14992">RAP</a> accepted to EMNLP 2023 Main (planning with world models).</div>
               </div>
               <div class="news-item">
                 <span class="news-date">Sep 2023</span>
-                <div class="news-content"><a href="https://arxiv.org/abs/2305.11554">ToolkenGPT</a> accepted as <strong>oral presentation</strong> at NeurIPS 2023: augmenting LLMs with efficient tool learning.</div>
+                <div class="news-content"><a href="https://arxiv.org/abs/2305.11554">ToolkenGPT</a> accepted to NeurIPS 2023 (Oral).</div>
               </div>
               <div class="news-item">
                 <span class="news-date">Feb 2023</span>
@@ -461,7 +471,7 @@
               </div>
               <div class="news-item">
                 <span class="news-date">Jan 2023</span>
-                <div class="news-content"><a href="https://arxiv.org/abs/2303.02861">Multitask Prompt Tuning</a> accepted to ICLR 2023.</div>
+                <div class="news-content"><a href="https://arxiv.org/abs/2303.02861">Multitask Prompt Tuning</a> accepted to ICLR 2023 (parameter-efficient transfer learning).</div>
               </div>
               <div class="news-item">
                 <span class="news-date">Nov 2022</span>

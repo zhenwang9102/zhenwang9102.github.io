@@ -158,6 +158,7 @@
       padding: 18px; margin-bottom: 10px;
       transition: background-color 0.2s ease;
     }
+    .paper-card[id] { scroll-margin-top: 76px; }
     .paper-card:hover { background: rgba(0,100,177,.04); }
     .paper-image {
       flex-shrink: 0; width: 148px; height: 92px;
@@ -258,6 +259,7 @@
     @media (max-width: 768px) {
       body { font-size: 15px; }
       .paper-card { flex-direction: column; }
+      #year-2027, .paper-card[id] { scroll-margin-top: 146px; }
       .paper-image { width: 100%; height: 130px; }
       .paper-image img[src*="-logo."] { width: auto; height: auto; max-height: 64px; margin: 0 auto; }
       .view-toggle { flex-direction: column; width: 100%; }
@@ -375,6 +377,40 @@
         <h2 class="section-title">2027</h2>
 
         <div class="paper-card">
+          <div class="paper-image"><img src="/images/iclr-logo.png" alt="ICLR 2027" onerror="this.onerror=null;this.src='/images/ArXiv_logo_2022.png';"></div>
+          <div class="paper-content">
+            <h3 class="paper-title"><a href="https://openreview.net/forum?id=S7ZxLLUpbb">Mind2Dialogue: Training Human-Aware Language Models by Simulating User Mental States</a></h3>
+            <p class="paper-authors">Zixuan Wang*, Yufan Zhou*, Jinzhou Tang*, Xinle Yu, Chengjun Wu, Lyumanshan Ye, Zhaoxiang Feng, Letian Peng, Adyasha Patra, Fan Bai, Enze Ma, Zhengding Hu, Jianyang Gu, Zhao Wang, Yufei Ding, Jingbo Shang, Tianmin Shu, Zhiting Hu, <strong>Zhen Wang</strong>+</p>
+            <p class="paper-venue">ICLR 2027</p>
+            <p class="paper-description">A simulated user’s evolving beliefs and goals guide both sides of a dialogue. The resulting conversations train language models to infer user preferences.</p>
+            <div class="paper-links"><a href="https://openreview.net/forum?id=S7ZxLLUpbb">OpenReview</a><a href="https://arxiv.org/abs/2609.15972">arXiv</a><a href="https://arxiv.org/pdf/2609.15972">PDF</a><a href="https://wannabeyourfriend.github.io/mind2dialogue/">Website</a><a href="https://github.com/wannabeyourfriend/mind2dialogue">Code</a><a href="https://huggingface.co/datasets/wannabeyourfriend-hf/mind2dialogue">Dataset</a></div>
+            <p class="paper-mentions">NeurIPS 2026 <a href="https://bialign-workshop.github.io/neurips2026" title="NeurIPS 2026 Workshop on Dynamic Alignment in Human-AI Coupled Systems">BiAlign</a> and <a href="https://usersim-workshop.github.io/" title="NeurIPS 2026 Workshop on Grounded User Simulation for Model Evaluation and Training: Diversity, Fidelity, and Validity">UserSim</a> workshops.</p>
+          </div>
+        </div>
+
+        <div class="paper-card" id="leap-bench">
+          <div class="paper-image"><img src="/images/iclr-logo.png" alt="ICLR 2027"></div>
+          <div class="paper-content">
+            <h3 class="paper-title"><a href="https://openreview.net/forum?id=OZNDo04U7I">LEAP-Bench: Turning Raw Data into Scientific Claims</a></h3>
+            <p class="paper-authors">Laisi Chen, Jinyu Liu, Byung Joo Jeong, Jonghyun Moon, Anand Johnson Bokka, Jingxu Xie, Zhengding Hu, Seongho Kim, Ayushi Mishra, Kathryn E Brockmeyer, Shannon Sanaya Fender, Zhiting Hu, Yufei Ding, Daniel Kwabena Bediako, Luis A Jauregui, Ram Seshadri, Archana Raja, <strong>Zhen Wang</strong>+</p>
+            <p class="paper-venue">ICLR 2027</p>
+            <p class="paper-description">AI agents analyze raw measurements from materials science experiments. LEAP-Bench tests their ability to recover and explain published results.</p>
+            <div class="paper-links"><a href="https://openreview.net/forum?id=OZNDo04U7I">OpenReview</a></div>
+          </div>
+        </div>
+
+        <div class="paper-card" id="interpretability-lottery">
+          <div class="paper-image"><img src="/images/iclr-logo.png" alt="ICLR 2027"></div>
+          <div class="paper-content">
+            <h3 class="paper-title"><a href="https://openreview.net/forum?id=5m4uz1NzTg">When AI Explains AI: Understanding and Mitigating the Interpretability Lottery</a></h3>
+            <p class="paper-authors">Hsin-Yuan Lee, <strong>Zhen Wang</strong></p>
+            <p class="paper-venue">ICLR 2027</p>
+            <p class="paper-description">Different examples can lead to conflicting explanations of the same model feature. Selecting the strongest activations makes the explanations more consistent.</p>
+            <div class="paper-links"><a href="https://openreview.net/forum?id=5m4uz1NzTg">OpenReview</a></div>
+          </div>
+        </div>
+
+        <div class="paper-card">
           <div class="paper-image"><img src="/images/ArXiv_logo_2022.png" alt="PuzzRL" onerror="this.onerror=null;this.src='/images/ArXiv_logo_2022.png';"></div>
           <div class="paper-content">
             <h3 class="paper-title"><a href="https://arxiv.org/abs/2604.23838">PuzzRL: Piecing Together Concurrent RL Pipelines for Cost-Efficient LLM Post-Training</a></h3>
@@ -448,6 +484,19 @@
             <p class="paper-venue">EMNLP 2026</p>
             <p class="paper-description">Reveals a strong primacy bias in multimodal retrieval-augmented QA: placing gold passages first instead of last improves performance by 16-26 points, reversing the "lost-in-the-middle" U-shape into "Lost at the End."</p>
             <div class="paper-links"><a href="https://arxiv.org/abs/2606.16494">PDF</a></div>
+          </div>
+        </div>
+
+        <div class="paper-card">
+          <div class="paper-image"><img src="/images/emnlp-logo.png" alt="EMNLP 2026" onerror="this.onerror=null;this.src='/images/ArXiv_logo_2022.png';"></div>
+          <div class="paper-content">
+            <h3 class="paper-title"><a href="https://arxiv.org/abs/2511.07338">DeepPersona: A Generative Engine for Scaling Deep Synthetic Personas</a></h3>
+            <p class="paper-authors"><strong>Zhen Wang</strong>*+, Yufan Zhou*, Zhongyan Luo, Lyumanshan Ye, Adam Wood, Man Yao, Saab Mansour, Luoshang Pan</p>
+            <p class="paper-venue">EMNLP 2026</p>
+            <p class="paper-description">A generative engine for creating deep synthetic personas that enable realistic human simulation at scale.</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2511.07338">arXiv</a><a href="https://aclanthology.org/2026.findings-emnlp.2229.pdf">PDF</a></div>
+            <p class="paper-mentions">NeurIPS 2025 LAW Workshop (Spotlight) · NeurIPS 2026 <a href="https://social-llm-workshop.github.io/" title="Second Workshop on Large Language Models for Social Reasoning and Simulation">SocialAgent</a> workshop.</p>
+            <p class="paper-mentions">Covered by <a href="https://www.deepsona.ai/brief/how-synthetic-audiences-are-transforming-market-research-through-ai-personas">Deepsona</a></p>
           </div>
         </div>
 
@@ -543,18 +592,6 @@
         </div>
 
         <div class="paper-card">
-          <div class="paper-image"><img src="/images/ArXiv_logo_2022.png" alt="Mind2Dialogue" onerror="this.onerror=null;this.src='/images/ArXiv_logo_2022.png';"></div>
-          <div class="paper-content">
-            <h3 class="paper-title"><a href="https://arxiv.org/abs/2609.15972">Mind2Dialogue: Training Human-Aware Language Models by Simulating User Mental States</a></h3>
-            <p class="paper-authors">Zixuan Wang*, Yufan Zhou*, Jinzhou Tang*, Xinle Yu, Chengjun Wu, Lyumanshan Ye, Zhaoxiang Feng, Letian Peng, Adyasha Patra, Fan Bai, Enze Ma, Zhengding Hu, Jianyang Gu, Zhao Wang, Yufei Ding, Jingbo Shang, Tianmin Shu, Zhiting Hu, <strong>Zhen Wang</strong>+</p>
-            <p class="paper-venue">In submission</p>
-            <p class="paper-description">Simulated user mental states provide privileged supervision for training language models in personalization and theory of mind.</p>
-            <div class="paper-links"><a href="https://arxiv.org/abs/2609.15972">arXiv</a><a href="https://arxiv.org/pdf/2609.15972">PDF</a><a href="https://wannabeyourfriend.github.io/mind2dialogue/">Website</a><a href="https://github.com/wannabeyourfriend/mind2dialogue">Code</a></div>
-            <p class="paper-mentions">To appear at the NeurIPS 2026 <a href="https://bialign-workshop.github.io/neurips2026" title="NeurIPS 2026 Workshop on Dynamic Alignment in Human-AI Coupled Systems">BiAlign</a> and <a href="https://usersim-workshop.github.io/" title="NeurIPS 2026 Workshop on Grounded User Simulation for Model Evaluation and Training: Diversity, Fidelity, and Validity">UserSim</a> workshops.</p>
-          </div>
-        </div>
-
-        <div class="paper-card">
           <div class="paper-image"><img src="/images/ArXiv_logo_2022.png" alt="HypoEvolve" onerror="this.onerror=null;this.src='/images/ArXiv_logo_2022.png';"></div>
           <div class="paper-content">
             <h3 class="paper-title"><a href="https://arxiv.org/abs/2609.15938">HypoEvolve: Genetic Algorithms Enable Multi-Agent LLMs to Discover Scientific Hypotheses</a></h3>
@@ -601,19 +638,6 @@
             <p class="paper-description">Contributed TaijiChat, a Paper Copilot for multi-omics discovery of transcription factors for T cell programming.</p>
             <div class="paper-links"><a href="https://www.nature.com/articles/s41586-025-09989-7">PDF</a></div>
             <p class="paper-media"><span class="label">Media Coverage:</span> <a href="https://www.nature.com/articles/d41586-026-00391-5">Nature News</a>, <a href="https://www.genengnews.com/topics/omics/t-cell-programming-transcription-factors-unveiled-by-atlas-discovery">GEN</a>, <a href="https://www.salk.edu/news-release/could-these-two-genes-make-t-cells-unstoppable">Salk News</a>, <a href="https://www.technologynetworks.com/cell-science/news/recipe-for-reversing-t-cell-exhaustion-discovered-409321">Technology Networks</a></p>
-          </div>
-        </div>
-
-        <div class="paper-card">
-          <div class="paper-image"><img src="/images/neurips-logo.png" alt="NeurIPS 2025" onerror="this.onerror=null;this.src='/images/ArXiv_logo_2022.png';"></div>
-          <div class="paper-content">
-            <h3 class="paper-title"><a href="https://arxiv.org/abs/2511.07338">DeepPersona: A Generative Engine for Scaling Deep Synthetic Personas</a></h3>
-            <p class="paper-authors"><strong>Zhen Wang</strong>*, Yufan Zhou*, Zhongyan Luo, Lyumanshan Ye, Adam Wood, Man Yao, Saab Mansour, Luoshang Pan</p>
-            <p class="paper-venue">EMNLP 2026 (Findings); Spotlight at NeurIPS 2025 LAW Workshop</p>
-            <p class="paper-description">A generative engine for creating deep synthetic personas that enable realistic human simulation at scale.</p>
-            <div class="paper-links"><a href="https://arxiv.org/abs/2511.07338">PDF</a></div>
-            <p class="paper-mentions">To appear at the NeurIPS 2026 <a href="https://social-llm-workshop.github.io/" title="Second Workshop on Large Language Models for Social Reasoning and Simulation">SocialAgent</a> workshop.</p>
-            <p class="paper-mentions">Covered by <a href="https://www.deepsona.ai/brief/how-synthetic-audiences-are-transforming-market-research-through-ai-personas">Deepsona</a></p>
           </div>
         </div>
 
@@ -1080,6 +1104,17 @@
         <h2 class="section-title">Knowledge-Structured Representation Learning</h2>
 
         <div class="paper-card">
+          <div class="paper-image"><img src="/images/iclr-logo.png" alt="ICLR 2027"></div>
+          <div class="paper-content">
+            <h3 class="paper-title"><a href="https://openreview.net/forum?id=5m4uz1NzTg">When AI Explains AI: Understanding and Mitigating the Interpretability Lottery</a></h3>
+            <p class="paper-authors">Hsin-Yuan Lee, <strong>Zhen Wang</strong></p>
+            <p class="paper-venue">ICLR 2027</p>
+            <p class="paper-description">Different examples can lead to conflicting explanations of the same model feature. Selecting the strongest activations makes the explanations more consistent.</p>
+            <div class="paper-links"><a href="https://openreview.net/forum?id=5m4uz1NzTg">OpenReview</a></div>
+          </div>
+        </div>
+
+        <div class="paper-card">
           <div class="paper-image"><img src="/images/mpt_overview.png" alt="MPT" onerror="this.onerror=null;this.src='/images/ArXiv_logo_2022.png';"></div>
           <div class="paper-content">
             <h3 class="paper-title"><a href="https://arxiv.org/abs/2303.02861">Multitask Prompt Tuning Enables Parameter-Efficient Transfer Learning</a></h3>
@@ -1309,6 +1344,18 @@
         <h2 class="section-title">Human-Aligned Learning and Evaluation</h2>
 
         <div class="paper-card">
+          <div class="paper-image"><img src="/images/iclr-logo.png" alt="ICLR 2027" onerror="this.onerror=null;this.src='/images/ArXiv_logo_2022.png';"></div>
+          <div class="paper-content">
+            <h3 class="paper-title"><a href="https://openreview.net/forum?id=S7ZxLLUpbb">Mind2Dialogue: Training Human-Aware Language Models by Simulating User Mental States</a></h3>
+            <p class="paper-authors">Zixuan Wang*, Yufan Zhou*, Jinzhou Tang*, Xinle Yu, Chengjun Wu, Lyumanshan Ye, Zhaoxiang Feng, Letian Peng, Adyasha Patra, Fan Bai, Enze Ma, Zhengding Hu, Jianyang Gu, Zhao Wang, Yufei Ding, Jingbo Shang, Tianmin Shu, Zhiting Hu, <strong>Zhen Wang</strong>+</p>
+            <p class="paper-venue">ICLR 2027</p>
+            <p class="paper-description">A simulated user’s evolving beliefs and goals guide both sides of a dialogue. The resulting conversations train language models to infer user preferences.</p>
+            <div class="paper-links"><a href="https://openreview.net/forum?id=S7ZxLLUpbb">OpenReview</a><a href="https://arxiv.org/abs/2609.15972">arXiv</a><a href="https://arxiv.org/pdf/2609.15972">PDF</a><a href="https://wannabeyourfriend.github.io/mind2dialogue/">Website</a><a href="https://github.com/wannabeyourfriend/mind2dialogue">Code</a><a href="https://huggingface.co/datasets/wannabeyourfriend-hf/mind2dialogue">Dataset</a></div>
+            <p class="paper-mentions">NeurIPS 2026 <a href="https://bialign-workshop.github.io/neurips2026" title="NeurIPS 2026 Workshop on Dynamic Alignment in Human-AI Coupled Systems">BiAlign</a> and <a href="https://usersim-workshop.github.io/" title="NeurIPS 2026 Workshop on Grounded User Simulation for Model Evaluation and Training: Diversity, Fidelity, and Validity">UserSim</a> workshops.</p>
+          </div>
+        </div>
+
+        <div class="paper-card">
           <div class="paper-image"><img src="/images/emnlp-logo.png" alt="EMNLP 2026" onerror="this.onerror=null;this.src='/images/ArXiv_logo_2022.png';"></div>
           <div class="paper-content">
             <h3 class="paper-title"><a href="https://arxiv.org/abs/2606.16494">Lost at the End: Primacy Bias in Multimodal Retrieval-Augmented Question Answering</a></h3>
@@ -1331,26 +1378,14 @@
         </div>
 
         <div class="paper-card">
-          <div class="paper-image"><img src="/images/ArXiv_logo_2022.png" alt="Mind2Dialogue" onerror="this.onerror=null;this.src='/images/ArXiv_logo_2022.png';"></div>
-          <div class="paper-content">
-            <h3 class="paper-title"><a href="https://arxiv.org/abs/2609.15972">Mind2Dialogue: Training Human-Aware Language Models by Simulating User Mental States</a></h3>
-            <p class="paper-authors">Zixuan Wang*, Yufan Zhou*, Jinzhou Tang*, Xinle Yu, Chengjun Wu, Lyumanshan Ye, Zhaoxiang Feng, Letian Peng, Adyasha Patra, Fan Bai, Enze Ma, Zhengding Hu, Jianyang Gu, Zhao Wang, Yufei Ding, Jingbo Shang, Tianmin Shu, Zhiting Hu, <strong>Zhen Wang</strong>+</p>
-            <p class="paper-venue">In submission</p>
-            <p class="paper-description">Simulated user mental states provide privileged supervision for training language models in personalization and theory of mind.</p>
-            <div class="paper-links"><a href="https://arxiv.org/abs/2609.15972">arXiv</a><a href="https://arxiv.org/pdf/2609.15972">PDF</a><a href="https://wannabeyourfriend.github.io/mind2dialogue/">Website</a><a href="https://github.com/wannabeyourfriend/mind2dialogue">Code</a></div>
-            <p class="paper-mentions">To appear at the NeurIPS 2026 <a href="https://bialign-workshop.github.io/neurips2026" title="NeurIPS 2026 Workshop on Dynamic Alignment in Human-AI Coupled Systems">BiAlign</a> and <a href="https://usersim-workshop.github.io/" title="NeurIPS 2026 Workshop on Grounded User Simulation for Model Evaluation and Training: Diversity, Fidelity, and Validity">UserSim</a> workshops.</p>
-          </div>
-        </div>
-
-        <div class="paper-card">
-          <div class="paper-image"><img src="/images/neurips-logo.png" alt="NeurIPS 2025" onerror="this.onerror=null;this.src='/images/ArXiv_logo_2022.png';"></div>
+          <div class="paper-image"><img src="/images/emnlp-logo.png" alt="EMNLP 2026" onerror="this.onerror=null;this.src='/images/ArXiv_logo_2022.png';"></div>
           <div class="paper-content">
             <h3 class="paper-title"><a href="https://arxiv.org/abs/2511.07338">DeepPersona: A Generative Engine for Scaling Deep Synthetic Personas</a></h3>
-            <p class="paper-authors"><strong>Zhen Wang</strong>*, Yufan Zhou*, Zhongyan Luo, Lyumanshan Ye, Adam Wood, Man Yao, Saab Mansour, Luoshang Pan</p>
-            <p class="paper-venue">EMNLP 2026 (Findings); Spotlight at NeurIPS 2025 LAW Workshop</p>
+            <p class="paper-authors"><strong>Zhen Wang</strong>*+, Yufan Zhou*, Zhongyan Luo, Lyumanshan Ye, Adam Wood, Man Yao, Saab Mansour, Luoshang Pan</p>
+            <p class="paper-venue">EMNLP 2026</p>
             <p class="paper-description">A generative engine for creating deep synthetic personas that enable realistic human simulation at scale.</p>
-            <div class="paper-links"><a href="https://arxiv.org/abs/2511.07338">PDF</a></div>
-            <p class="paper-mentions">To appear at the NeurIPS 2026 <a href="https://social-llm-workshop.github.io/" title="Second Workshop on Large Language Models for Social Reasoning and Simulation">SocialAgent</a> workshop.</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2511.07338">arXiv</a><a href="https://aclanthology.org/2026.findings-emnlp.2229.pdf">PDF</a></div>
+            <p class="paper-mentions">NeurIPS 2025 LAW Workshop (Spotlight) · NeurIPS 2026 <a href="https://social-llm-workshop.github.io/" title="Second Workshop on Large Language Models for Social Reasoning and Simulation">SocialAgent</a> workshop.</p>
             <p class="paper-mentions">Covered by <a href="https://www.deepsona.ai/brief/how-synthetic-audiences-are-transforming-market-research-through-ai-personas">Deepsona</a></p>
           </div>
         </div>
@@ -1422,6 +1457,17 @@
       <!-- Topic 5: Scientific AI -->
       <section class="section topic-section" id="topic-5">
         <h2 class="section-title">Scientific Foundation Models and AI Scientists</h2>
+
+        <div class="paper-card">
+          <div class="paper-image"><img src="/images/iclr-logo.png" alt="ICLR 2027"></div>
+          <div class="paper-content">
+            <h3 class="paper-title"><a href="https://openreview.net/forum?id=OZNDo04U7I">LEAP-Bench: Turning Raw Data into Scientific Claims</a></h3>
+            <p class="paper-authors">Laisi Chen, Jinyu Liu, Byung Joo Jeong, Jonghyun Moon, Anand Johnson Bokka, Jingxu Xie, Zhengding Hu, Seongho Kim, Ayushi Mishra, Kathryn E Brockmeyer, Shannon Sanaya Fender, Zhiting Hu, Yufei Ding, Daniel Kwabena Bediako, Luis A Jauregui, Ram Seshadri, Archana Raja, <strong>Zhen Wang</strong>+</p>
+            <p class="paper-venue">ICLR 2027</p>
+            <p class="paper-description">AI agents analyze raw measurements from materials science experiments. LEAP-Bench tests their ability to recover and explain published results.</p>
+            <div class="paper-links"><a href="https://openreview.net/forum?id=OZNDo04U7I">OpenReview</a></div>
+          </div>
+        </div>
 
         <div class="paper-card">
           <div class="paper-image"><img src="/images/ArXiv_logo_2022.png" alt="PrimeScientist" onerror="this.onerror=null;this.src='/images/ArXiv_logo_2022.png';"></div>
