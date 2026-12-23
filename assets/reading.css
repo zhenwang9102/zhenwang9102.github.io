@@ -1,0 +1,43 @@
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("sourceserif4.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+/* Keep the site navigation, headings and metadata in the system font. */
+.content :is(p, .lead-list, .news-content, .recruitment-invitation, .paper-title) {
+  font-family: "Source Serif 4", Georgia, serif;
+}
+
+.content .section {
+  padding-bottom: 18px;
+}
+
+.content .section:not(:first-child) {
+  padding-top: 20px;
+}
+
+.content .section > p,
+.content .recruitment-invitation {
+  font-size: 17px;
+  line-height: 1.56;
+}
+
+.content .section > p:not(:last-child) {
+  margin-bottom: 10px;
+}
+
+.content .recruitment-invitation {
+  padding-block: 13px;
+}
+
+.content .lead-list li {
+  padding-block: 4px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.content .news-content {
+  font-size: 14.5px;
+}
