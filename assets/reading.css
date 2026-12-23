@@ -5,9 +5,20 @@
   font-display: swap;
 }
 
-/* Keep the site navigation, headings and metadata in the system font. */
-.content :is(p, .lead-list, .news-content, .recruitment-invitation, .paper-title) {
+.content {
   font-family: "Source Serif 4", Georgia, serif;
+}
+
+/* Match the navigation and sidebar for headings and view controls. */
+.content :is(
+  .section-title,
+  .services-category-title,
+  .pillar-title,
+  .keyword-category-title,
+  .view-toggle,
+  .topic-nav
+) {
+  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 }
 
 .content .section {
