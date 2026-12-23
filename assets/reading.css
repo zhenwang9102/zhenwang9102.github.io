@@ -29,13 +29,45 @@
   padding-top: 20px;
 }
 
+/* Long-form text on the homepage and lab page. */
 .content .section > p,
-.content .recruitment-invitation {
+.content .recruitment-invitation,
+.content .recruitment-copy p,
+.content .email-subject,
+.content .lead-list li {
   font-size: 17px;
   line-height: 1.56;
 }
 
-.content .section > p:not(:last-child) {
+/* Use weight and color to distinguish titles from the rest of each entry. */
+.content :is(
+  .news-content, .alumni-name,
+  .paper-title, .paper-authors, .paper-venue, .paper-description,
+  .talk-where, .honor-content, .services-list li,
+  .section-intro, .blog-card h3, .blog-card p,
+  .research-intro p, .highlight-tag, .pillars-intro,
+  .pillar-content, .keywords-intro, .keyword-list
+) {
+  font-size: 14.5px;
+  line-height: 1.5;
+}
+
+/* Supporting details, dates and small links. */
+.content :is(
+  .news-date, .news-older summary,
+  .person-role, .person-links, .alumni-path,
+  .pub-legend, .paper-venue .highlight, .paper-media, .paper-mentions,
+  .paper-links a, .paper-links .soon,
+  .talk-date, .talk-link, .honor-year, .honor-note,
+  .service-years, .service-role, .workshop-people,
+  .section-intro em, .blog-date, .featured-tag, .read-more, .footer-meta
+) {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.content .section > p:not(:last-child),
+.content .recruitment-copy p:not(:last-child) {
   margin-bottom: 10px;
 }
 
@@ -45,10 +77,15 @@
 
 .content .lead-list li {
   padding-block: 4px;
-  font-size: 16px;
-  line-height: 1.5;
+  text-wrap: pretty;
 }
 
-.content .news-content {
-  font-size: 14.5px;
+/* Keep month and year on the same line inside the scrolling news list. */
+.content .news-item {
+  grid-template-columns: minmax(70px, max-content) minmax(0, 1fr);
+}
+
+.content .news-date,
+.content .paper-authors strong {
+  white-space: nowrap;
 }
